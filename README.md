@@ -22,10 +22,10 @@ leetcode-tracker/
 
 | Difficulty | Solutions |
 |---|---:|
-| Easy | 0 |
-| Medium | 1 |
-| Hard | 0 |
-| **Total** | **1** |
+| Easy | 1 |
+| Medium | 2 |
+| Hard | 2 |
+| **Total** | **5** |
 
 ## Solution Format
 
